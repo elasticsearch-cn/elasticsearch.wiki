@@ -47,7 +47,7 @@
 
 ## Create a chapter branch -- _Rule #1: Never work on master or cn!_
 
-*`git checkout -b chapter/chapter1_part1 `for chapter #1 branch and the first doc in this chapter
+*`git checkout -b chapter/chapter1/getting-started.asciidoc `for chapter #1 branch and the first doc in this chapter
 
 5. Translate
 
