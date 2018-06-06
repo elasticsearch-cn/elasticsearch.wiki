@@ -55,18 +55,18 @@
 
 6. Review locally （ https://github.com/elastic/docs ） 
 
-方法1：可以用 Atom 编辑， 下载 Asciidoc Preview 插件就可以实时翻译预览效果。
+ 方法一：可以用 Atom 编辑， 下载 Asciidoc Preview 插件就可以实时翻译预览效果。
 
-方法2：使用官方编译工具
-`git clone git@github.com:elastic/docs.git`
+ 方法二：使用官方编译工具
+ `git clone git@github.com:elastic/docs.git`
 
-编译所有文件：
-./docs/build_docs.pl --doc index.asciidoc --out es-book-output/ --open --chunk=1
+ 编译所有文件：
+ ./docs/build_docs.pl --doc index.asciidoc --out es-book-output/ --open --chunk=1
 
-编译单个文件：
-./docs/build_docs.pl --doc path/to/some/page.asciidoc --lenient --single --open
+ 编译单个文件：
+ ./docs/build_docs.pl --doc path/to/some/page.asciidoc --lenient --single --open
 
-更多命令查看 https://github.com/elastic/docs
+ 更多命令查看 https://github.com/elastic/docs
 
 * Warning
 The output/dir/ will be deleted and recreated, so don’t point it at a directory with contents that you want to keep.
